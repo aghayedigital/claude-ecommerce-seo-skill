@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "{{product name}}",
+  "image": ["https://example.com/images/{{product}}-1.jpg"],
+  "description": "{{unique product summary, same as visible on the page}}",
+  "sku": "{{sku}}",
+  "gtin13": "{{EAN/GTIN if available, otherwise remove}}",
+  "mpn": "{{manufacturer part number if available, otherwise remove}}",
+  "brand": { "@type": "Brand", "name": "{{brand}}" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://example.com/products/{{handle}}",
+    "price": "{{numeric price, Latin digits, no thousand separators}}",
+    "priceCurrency": "{{ISO 4217 code, e.g. USD, EUR, IRR}}",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": { "@type": "MonetaryAmount", "value": "{{shipping cost}}", "currency": "{{ISO code}}" },
+      "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "{{ISO 3166-1 alpha-2}}" },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY" },
+        "transitTime": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 5, "unitCode": "DAY" }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "{{ISO 3166-1 alpha-2}}",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 30,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": "https://schema.org/FreeReturn"
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "{{only if real reviews are shown on the page, otherwise remove this block}}",
+    "reviewCount": "{{count}}"
+  }
+}
