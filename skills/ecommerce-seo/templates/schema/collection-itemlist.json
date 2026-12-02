@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "{{category H1}}",
+  "url": "https://example.com/{{category}}/",
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 2,
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "url": "https://example.com/products/{{product-1}}" },
+      { "@type": "ListItem", "position": 2, "url": "https://example.com/products/{{product-2}}" }
+    ]
+  }
+}
