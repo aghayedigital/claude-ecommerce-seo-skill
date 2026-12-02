@@ -1,14 +1,14 @@
 {
-  "name": "aghayedigital-seo",
+  "name": "aghayedigital",
   "owner": {
     "name": "Aghaye Digital",
     "url": "https://www.aghayedigital.com/"
   },
   "plugins": [
     {
-      "name": "amoo-ehsan-seo",
+      "name": "ecommerce-seo-pilot",
       "source": "./",
-      "description": "اسکیل سئوی عمو احسان؛ سئوی فروشگاهی و دسته‌بندی محصولات به فارسی"
+      "description": "Ecommerce SEO assistant for any platform and any language, by Ehsan Ahmadzade (Aghaye Digital)."
     }
   ]
 }

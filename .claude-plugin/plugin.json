@@ -1,18 +1,13 @@
 {
-  "name": "amoo-ehsan-seo",
-  "version": "0.1.0",
-  "description": "اسکیل سئوی عمو احسان: سئوی فروشگاه‌های اینترنتی و صفحات دسته‌بندی محصولات برای بازار فارسی",
+  "name": "ecommerce-seo-pilot",
+  "version": "0.9.0",
+  "description": "Ecommerce SEO assistant for online stores on any platform and in any language: store audits, category and product page SEO, keyword mapping, faceted navigation, international SEO and hreflang, Search Console analysis, internal linking.",
   "author": {
-    "name": "احسان احمدزاده (آقای دیجیتال)",
+    "name": "Ehsan Ahmadzade (Aghaye Digital)",
     "url": "https://www.aghayedigital.com/"
   },
-  "homepage": "https://www.aghayedigital.com/",
+  "homepage": "https://github.com/aghayedigital/claude-ecommerce-seo-skill",
+  "repository": "https://github.com/aghayedigital/claude-ecommerce-seo-skill",
   "license": "MIT",
-  "keywords": [
-    "seo",
-    "ecommerce",
-    "woocommerce",
-    "persian",
-    "category-seo"
-  ]
+  "keywords": ["seo", "ecommerce", "woocommerce", "shopify", "category-seo", "product-seo", "hreflang", "search-console", "multilingual", "persian"]
 }
